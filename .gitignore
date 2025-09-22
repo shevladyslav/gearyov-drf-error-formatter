@@ -1,0 +1,8 @@
+# IDEA
+.idea
+
+# Dist
+dist
+
+# venv
+.venv
